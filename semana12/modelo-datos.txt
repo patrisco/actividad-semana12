@@ -1,0 +1,21 @@
+Modelo básico de datos
+
+Entidad: Causa
+
+Atributos:
+- id
+- titulo
+- descripcion
+- fecha
+
+Esta entidad almacena la información principal de cada causa creada por los ciudadanos.
+
+Entidad: Apoyo
+
+Atributos:
+- id
+- causa_id
+- nombre
+- fecha
+
+Esta entidad registra los apoyos realizados por los ciudadanos. El campo causa_id permite relacionar cada apoyo con la causa correspondiente.
